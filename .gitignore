@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- AI Agents & Specialized Tools ---
+.agent/
+antigravity-kit/
+AGENT_FLOW.md
+KIT_README.md
+scratch/
+
+# --- Local Config & User Data ---
+config.json
+DCL_ASSINADOS/
+
+# --- Environment & OS ---
+.venv/
+env/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Test Data Residue ---
+*.pdf
+*.xlsx
+!DONT_MOVE/*.xlsx

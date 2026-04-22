@@ -1,0 +1,26 @@
+============================================================
+           DCL AUTOMATICO - SLB Production Chemistry
+============================================================
+
+Este programa automatiza a geracao de Declaracoes de Conteudo 
+Local (DCL) a partir de notas fiscais (DANFE) em PDF.
+
+------------------------------------------------------------
+COMO USAR:
+------------------------------------------------------------
+1. Clique duas vezes no arquivo: INICIAR_AUTOMACAO.bat
+2. O programa verificara as bibliotecas necessarias e abrira.
+3. Clique em "Anexar PDF" e selecione a Nota Fiscal desejada.
+4. Confira as informacoes na tela.
+5. Clique em "Assinar e Baixar".
+6. O resultado sera salvo na sua pasta de Downloads.
+
+------------------------------------------------------------
+DEMAIS ARQUIVOS:
+------------------------------------------------------------
+- DONT_MOVE/: Contem o modelo Excel mestre (nao altere o nome).
+- src/: Contem o codigo-fonte do programa.
+- config.json: Salva automaticamente suas preferencias.
+
+Para ajuda técnica, contacte Davi Dias.
+------------------------------------------------------------
